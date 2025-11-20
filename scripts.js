@@ -1,1 +1,2 @@
-console.log("Coded by: Jedi Gus")
+let name = "Jedi Gus"
+console.log("Coded by: " + name)
